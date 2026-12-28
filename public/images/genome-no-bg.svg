@@ -1,9 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#ff6900">
-  <path d="M25 8h17a1 1 0 0 1 .8 1.6
-           C31 25 39 30 60 41S88 70 76.7 91
-           a2 2 0 0 1-1.7 1H58a1 1 0 0 1-.8-1.6
-           C69 75 61 70 40 59S12 30 23.3 9
-           A2 2 0 0 1 25 8Z"/>
-  <path d="M65 8h16a1 1 0 0 1 1 1c-1 12-5 21-12 29l-16-9c6-6 9-12 10-20a1 1 0 0 1 1-1Z
-           M35 92H19a1 1 0 0 1-1-1c1-12 5-21 12-29l16 9c-6 6-9 12-10 20a1 1 0 0 1-1 1Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-120 -120 240 240">
+  <defs>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop offset="0.12" stop-color="#ff6900"/>
+      <stop offset="0.2" stop-color="#ff8533"/>
+      <stop offset="0.24" stop-color="#ffaa66"/>
+      <stop offset="0.34" stop-color="#ff6900"/>
+      <stop offset="0.56" stop-color="#ff6900"/>
+      <stop offset="0.75" stop-color="#e85000"/>
+      <stop offset="0.9" stop-color="#ff6900"/>
+    </linearGradient>
+    <!-- Leave a narrow gap where the opposite strand crosses in front. -->
+    <mask id="under" maskUnits="userSpaceOnUse" x="-120" y="-120" width="240" height="240">
+      <rect x="-120" y="-120" width="240" height="240" fill="white"/>
+      <path d="M-52 110 C-46 80 54 58 54 0 H46 C46 39 -57 61 -52 110Z"
+            stroke="black" stroke-width="11"/>
+    </mask>
+    <path id="strand" fill="url(#orange)" mask="url(#under)"
+          d="M52 -110 C46 -80 -54 -58 -54 0 S46 80 52 110
+             C57 61 -46 39 -46 0 S57 -61 52 -110Z"/>
+  </defs>
+  <use xlink:href="#strand"/>
+  <use xlink:href="#strand" transform="rotate(180)"/>
 </svg>
