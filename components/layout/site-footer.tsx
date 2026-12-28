@@ -144,14 +144,13 @@ export function SiteFooter() {
                 Powered by
               </p>
 
-              <div className="relative flex size-24 items-center justify-center sm:size-28">
-                <div className="absolute inset-2 rounded-full bg-[#ff6901]/25 blur-2xl" />
+              <div className="flex size-24 items-center justify-center sm:size-28">
                 <Image
-                  src="/images/genome-no-bg.png"
+                  src="/images/genome-no-bg.svg"
                   alt="GenomeJS logo"
                   width={112}
                   height={112}
-                  className="relative z-10 size-20 object-contain sm:size-24"
+                  className="size-20 object-contain sm:size-24 dark:filter-[drop-shadow(0_0_1.5px_#ff69008c)_drop-shadow(0_0_5px_#ff59005c)]"
                 />
               </div>
 

@@ -9,14 +9,13 @@ type LogoProps = {
 export function Logo({ className, compact = false }: LogoProps) {
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
-      {/* <span className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-card text-foreground shadow-sm"> */}
       <Image
-        src="/images/genome-no-bg.png"
+        src="/images/genome-no-bg.svg"
         alt="GenomeJS logo"
         width={40}
         height={40}
+        className="dark:drop-shadow-[0_0_2px_#ff690080]"
       />
-      {/* </span> */}
 
       {!compact ? (
         <span className="text-base font-semibold tracking-tight">
